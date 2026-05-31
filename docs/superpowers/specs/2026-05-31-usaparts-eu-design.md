@@ -134,7 +134,7 @@ data only.
 - Phase 0: site live, EPN approved, eBay keys working.
 - Phase 1: indexed programmatic pages > 0, first affiliate click, first commission.
 - Phase 2: organic clicks trending up (GSC); EPN earnings cover hosting; growing indexed pages.
-- Phase 3: oepartspartssearch.com live on shared engine.
+- Phase 3: oepartssearch.com live on shared engine.
 
 ## 9. Risks & open questions
 
