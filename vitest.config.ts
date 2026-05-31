@@ -1,10 +1,18 @@
 import { defineConfig } from "vitest/config";
-import { resolve } from "path";
+import path from "path";
+import { fileURLToPath } from "url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(__dirname, ".");
+
 export default defineConfig({
   resolve: {
-    alias: {
-      "@": resolve(__dirname, "."),
-    },
+    alias: [
+      { find: /^@\/(.*)$/, replacement: `${root}/$1` },
+    ],
   },
-  test: { include: ["tests/**/*.test.ts"], environment: "node" },
+  test: {
+    include: ["tests/**/*.test.ts"],
+    environment: "node",
+  },
 });
